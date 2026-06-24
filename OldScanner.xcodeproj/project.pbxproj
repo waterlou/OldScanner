@@ -1,0 +1,330 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		001122334455667788990014 /* OldScannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001122334455667788990013 /* OldScannerApp.swift */; };
+		001122334455667788990029 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 001122334455667788990027 /* Assets.xcassets */; };
+		001122334455667788990016 /* ScannerDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001122334455667788990015 /* ScannerDevice.swift */; };
+		001122334455667788990018 /* ScanMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001122334455667788990017 /* ScanMode.swift */; };
+		00112233445566778899001A /* ScanSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001122334455667788990019 /* ScanSettings.swift */; };
+		00112233445566778899001C /* ScannedPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00112233445566778899001B /* ScannedPage.swift */; };
+		00112233445566778899001E /* ScanService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00112233445566778899001D /* ScanService.swift */; };
+		001122334455667788990020 /* ScannerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00112233445566778899001F /* ScannerViewModel.swift */; };
+		001122334455667788990022 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001122334455667788990021 /* ContentView.swift */; };
+		001122334455667788990024 /* PageThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001122334455667788990023 /* PageThumbnailView.swift */; };
+		001122334455667788990026 /* OutputSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 001122334455667788990025 /* OutputSettings.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		001122334455667788990009 /* OldScanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OldScanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		001122334455667788990013 /* OldScannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OldScannerApp.swift; sourceTree = "<group>"; };
+		001122334455667788990015 /* ScannerDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerDevice.swift; sourceTree = "<group>"; };
+		001122334455667788990017 /* ScanMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanMode.swift; sourceTree = "<group>"; };
+		001122334455667788990019 /* ScanSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanSettings.swift; sourceTree = "<group>"; };
+		00112233445566778899001B /* ScannedPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannedPage.swift; sourceTree = "<group>"; };
+		00112233445566778899001D /* ScanService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanService.swift; sourceTree = "<group>"; };
+		00112233445566778899001F /* ScannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerViewModel.swift; sourceTree = "<group>"; };
+		001122334455667788990021 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		001122334455667788990023 /* PageThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageThumbnailView.swift; sourceTree = "<group>"; };
+		001122334455667788990025 /* OutputSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutputSettings.swift; sourceTree = "<group>"; };
+		001122334455667788990027 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		001122334455667788990002 /* = */ = {
+			isa = PBXGroup;
+			children = (
+				001122334455667788990003 /* OldScanner */,
+				001122334455667788990008 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		001122334455667788990003 /* OldScanner */ = {
+			isa = PBXGroup;
+			children = (
+				001122334455667788990004 /* Models */,
+				001122334455667788990005 /* Services */,
+				001122334455667788990006 /* ViewModels */,
+				001122334455667788990007 /* Views */,
+				001122334455667788990027 /* Assets.xcassets */,
+				001122334455667788990013 /* OldScannerApp.swift */,
+			);
+			path = Sources/OldScanner;
+			sourceTree = "<group>";
+		};
+		001122334455667788990004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				001122334455667788990015 /* ScannerDevice.swift */,
+				001122334455667788990017 /* ScanMode.swift */,
+				001122334455667788990019 /* ScanSettings.swift */,
+				00112233445566778899001B /* ScannedPage.swift */,
+				001122334455667788990025 /* OutputSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		001122334455667788990005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				00112233445566778899001D /* ScanService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		001122334455667788990006 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				00112233445566778899001F /* ScannerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		001122334455667788990007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				001122334455667788990021 /* ContentView.swift */,
+				001122334455667788990023 /* PageThumbnailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		001122334455667788990008 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				001122334455667788990009 /* OldScanner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00112233445566778899000A /* OldScanner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 001122334455667788990012 /* Build configuration list for PBXNativeTarget "OldScanner" */;
+			buildPhases = (
+				00112233445566778899000B /* Sources */,
+				001122334455667788990028 /* Resources */,
+				00112233445566778899000C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OldScanner;
+			productName = OldScanner;
+			productReference = 001122334455667788990009 /* OldScanner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		001122334455667788990001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					00112233445566778899000A = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 001122334455667788990011 /* Build configuration list for PBXProject "OldScanner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 001122334455667788990002;
+			productRefGroup = 001122334455667788990008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00112233445566778899000A /* OldScanner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00112233445566778899000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				001122334455667788990014 /* OldScannerApp.swift in Sources */,
+				001122334455667788990016 /* ScannerDevice.swift in Sources */,
+				001122334455667788990018 /* ScanMode.swift in Sources */,
+				00112233445566778899001A /* ScanSettings.swift in Sources */,
+				00112233445566778899001C /* ScannedPage.swift in Sources */,
+				00112233445566778899001E /* ScanService.swift in Sources */,
+				001122334455667788990020 /* ScannerViewModel.swift in Sources */,
+				001122334455667788990022 /* ContentView.swift in Sources */,
+				001122334455667788990024 /* PageThumbnailView.swift in Sources */,
+				001122334455667788990026 /* OutputSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00112233445566778899000C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		001122334455667788990028 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				001122334455667788990029 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00112233445566778899000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		00112233445566778899000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		00112233445566778899000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMainStoryboardFile = "";
+				INFOPLIST_KEY_NSPrincipalClass = "";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scanner.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		001122334455667788990010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMainStoryboardFile = "";
+				INFOPLIST_KEY_NSPrincipalClass = "";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.scanner.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		001122334455667788990011 /* Build configuration list for PBXProject "OldScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00112233445566778899000D /* Debug */,
+				00112233445566778899000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		001122334455667788990012 /* Build configuration list for PBXNativeTarget "OldScanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00112233445566778899000F /* Debug */,
+				001122334455667788990010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 001122334455667788990001 /* Project object */;
+}
